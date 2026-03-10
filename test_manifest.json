@@ -1,0 +1,46 @@
+{
+  "bundles": [
+    {
+      "name": "ui/prefabs/uiloginmain.prefab",
+      "hash": "4cfcd833030622a07b7a64244635d5dd",
+      "dependencies": [
+        "ui/bossguanqia.spritepack",
+        "ui/bravepractice.spritepack",
+        "ui/chongzhu.spritepack",
+        "ui/chuzhan.spritepack",
+        "ui/common.spritepack",
+        "ui/common2.spritepack",
+        "ui/dating.spritepack",
+        "ui/dating_s.spritepack",
+        "ui/festival.spritepack",
+        "ui/festival_laodongjie_2023.spritepack",
+        "ui/fonts/fzy4jw.ttf",
+        "ui/fonts/poppins-regular.otf",
+        "ui/fonts/tahoma.ttf",
+        "ui/gjjingjichang.spritepack",
+        "ui/guide.spritepack",
+        "ui/herosummon.spritepack",
+        "ui/herotalent.spritepack",
+        "ui/jiesuan_s.spritepack",
+        "ui/legendchallenge.spritepack",
+        "ui/login_new.spritepack",
+        "ui/login_new/dianjikaishi.png",
+        "ui/maze.spritepack",
+        "ui/recharge.spritepack",
+        "ui/shouchong_s.spritepack",
+        "ui/timearea.spritepack",
+        "ui/xukongzhuzai_s.spritepack",
+        "ui/yingxiong_s.spritepack",
+        "ui/yingxiongfenjie.spritepack",
+        "ui/zaixianjianglia_s.spritepack",
+        "ui/zhenliegaiban.spritepack",
+        "ui/zhuangbei_s.spritepack",
+        "ui/zhuangbeijinjie.spritepack",
+        "ui/zhuangbeipingfen.spritepack",
+        "ui/zhuangbeipingfen_s.spritepack",
+        "ui/zhuangbeiqianghua.spritepack",
+        "ui/zhuangbeitihuan.spritepack"
+      ]
+    }
+  ]
+}
